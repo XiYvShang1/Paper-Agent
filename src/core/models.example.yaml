@@ -1,0 +1,51 @@
+# Copy this file to src/core/models.yaml and fill in real API keys locally.
+
+model-provider:
+  - deepseek
+  - dashscope
+  - siliconflow
+
+default-model:
+  model-provider: deepseek
+  model: deepseek-v4-flash
+
+default-embedding-model:
+  model-provider: siliconflow
+  model: BAAI/bge-large-zh-v1.5
+  dimension: 1024
+
+embedding-model:
+  model-provider: siliconflow
+  model: BAAI/bge-large-zh-v1.5
+  dimension: 1024
+
+reading-model:
+  model-provider: deepseek
+  model: deepseek-v4-flash
+
+writing-model:
+  model-provider: deepseek
+  model: deepseek-v4-flash
+
+chroma-embedding-model:
+  model-provider: siliconflow
+  model: BAAI/bge-large-zh-v1.5
+
+cluster-embedding-model:
+  model-provider: siliconflow
+  model: BAAI/bge-large-zh-v1.5
+
+deepseek:
+  api_key: DEEPSEEK_API_KEY
+  base_url: https://api.deepseek.com
+  supports_response_format: false
+
+siliconflow:
+  api_key: SILICONFLOW_API_KEY
+  base_url: https://api.siliconflow.cn/v1
+  supports_response_format: false
+
+dashscope:
+  api_key: DASHSCOPE_API_KEY
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  supports_response_format: false
