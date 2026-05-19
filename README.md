@@ -7,6 +7,8 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Agent_API-009688.svg)](https://fastapi.tiangolo.com/)
 [![Vue](https://img.shields.io/badge/Vue-3-42b883.svg)](https://vuejs.org/)
 
+**Language**: English | [中文](README_CN.md)
+
 Paper-Agent started as an academic survey report generation system. This version extends it into an **Agent Lab**: the UI is designed to show how agents plan, retrieve, read, analyze, write, review, cite, persist, and export research artifacts.
 
 ## Screenshots & Walkthrough
